@@ -9,9 +9,14 @@ Best general use case. Works well with multiple meshes. The outermost portions o
 Example artifacts due to bake cage intersecting the lips on opposite sides, causing incorrect sampling of the lips.
 ![](https://user-images.githubusercontent.com/10729295/58755345-1a703480-8497-11e9-98cf-823ce9190bb3.png)
 
-Tuning of the cage or baking range can greatly reduce issues. Also note the eyebrow (1) is a separate mesh overlapping the head but is baked properly. The lips (2) now are baking without intersection artifacts.
+Tuning of the cage or baking range can greatly reduce issues. Decrease the range when intersection artifacts are experienced, and increase where the bake misses sampling a surface entirely.
+
+Also note the eyebrow (1) is a separate mesh overlapping the head but is baked properly. The lips (2) now are baking without intersection artifacts.
 
 ![](https://user-images.githubusercontent.com/10729295/58755319-f6f8ba00-8495-11e9-8b2f-77dea4dd8880.png)
+
+Note the neck, from the same bake. The neck and head (source mesh) are two separate meshes. This bake handled the juncture smoothly. The lowpoly mesh is a single mesh so normal smoothing was taken into account during the bake.
+
 ![](https://user-images.githubusercontent.com/10729295/58755320-0546d600-8496-11e9-875a-15825de14851.png)
 
 ### Snap to Closest along Normal
