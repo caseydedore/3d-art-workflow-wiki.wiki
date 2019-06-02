@@ -1,0 +1,27 @@
+Baking in Retopo Room. Majority of "normal" use cases is to use Bake w/ Normal Map (Per Pixel).
+
+### Snap Modes
+https://user-images.githubusercontent.com/10729295/58755244-9a48cf80-8494-11e9-8d02-b85cf9117fb9.png
+
+### Snap to Outer Surface
+Best general use case. Works well with multiple meshes. The outermost portions of overlapping mesh will be sampled as long as the mesh is inside the bake cage. It's possible to experience artifacts where small details are concerned, especially on concave surfaces. Tuning the bake cage (range of baking) is important for these scenarios.
+
+Example artifacts due to bake cage intersecting the lips on opposite sides, causing incorrect sampling of the lips.
+https://user-images.githubusercontent.com/10729295/58755345-1a703480-8497-11e9-98cf-823ce9190bb3.png
+
+Tuning of the cage or baking range can greatly reduce issues. Also note the eyebrow (1) is a separate mesh overlapping the head but is baked properly. The lips (2) now are baking without intersection artifacts.
+https://user-images.githubusercontent.com/10729295/58755319-f6f8ba00-8495-11e9-8b2f-77dea4dd8880.png
+https://user-images.githubusercontent.com/10729295/58755320-0546d600-8496-11e9-875a-15825de14851.png
+
+### Snap to Closest along Normal
+This can be great for single objects and objects with complicated surfaces that do not overlap. With this mode it's possible to avoid artifacts on concave surfaces that are inherent to the other snapping mode, though will poorly handle overlapping mesh detail.
+
+Note that the eyebrow (1) is not baked properly. As a seperate mesh, it's further away from the lowpoly target mesh than the head, therefore the head is typically sampled instead. The lips (2) are one solid object and are baked well, however.
+
+https://user-images.githubusercontent.com/10729295/58755290-7639be00-8495-11e9-83aa-1f2dca91251d.png
+
+The neck is also a separate mesh, causing sampling issues here as well.
+https://user-images.githubusercontent.com/10729295/58755301-90739c00-8495-11e9-8dc6-cc2a875d42ca.png
+
+## Scan Depth Altering Tools
+Use these to adjust the bake cage (bake range). Can be helpful to edit a cage so visually, but also can be difficult to use in complicated areas.
