@@ -22,13 +22,11 @@ Surface materials in the Bake room.
 
 ![](https://user-images.githubusercontent.com/10729295/59483578-eeec3300-8e22-11e9-8d19-a9b67551b18a.png)
 
-Despite being created in the Retopo room with a single UV set, exporting the textures causes a number of texture sets to be exported. Also, so many textures applied to the object can be very memory intensive with large image bakes (this character file could max ~32 GB RAM when performing intensive operations due to huge texture bakes).
-
 Viewing the model in the UV room reveals that UV sets for the Paint object do not align with UV sets from the Retopo room. There is a UV set for each separate bake. They share the name of the original Retopo UV set.
 
 ![](https://user-images.githubusercontent.com/10729295/59483782-cfa1d580-8e23-11e9-8967-afe82d2641f1.png) 
 
-This actually becomes an issue when exporting textures because textures take on the UV set name. During export, each identically named UV set / texture group will overwrite the last sequentially.
+This is an issue when exporting textures because textures take on the related UV set name. In cases like this scenario, each UV set has the same name. During export, each identically named UV set / texture group will overwrite the last sequentially.
 
 ### Merge UV Sets in the UV Room to Merge Surface Materials
 
