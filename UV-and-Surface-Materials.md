@@ -34,5 +34,5 @@ This actually becomes an issue when exporting textures because textures take on 
 
 In the UV room, combine / rename UV sets as desired. Then, make sure to apply uv sets with the Apply UV-Set command. Afterward, delete unused UV sets.
 
-()[https://user-images.githubusercontent.com/10729295/59484515-f281b900-8e26-11e9-980f-0cabc2b4840a.png]
-()[https://user-images.githubusercontent.com/10729295/59484538-088f7980-8e27-11e9-8ea8-3d4c766c0a90.png]
+![](https://user-images.githubusercontent.com/10729295/59484515-f281b900-8e26-11e9-980f-0cabc2b4840a.png)
+![](https://user-images.githubusercontent.com/10729295/59484538-088f7980-8e27-11e9-8ea8-3d4c766c0a90.png)
