@@ -30,5 +30,9 @@ The neck is also a separate mesh, causing sampling issues here as well.
 
 ![](https://user-images.githubusercontent.com/10729295/58755301-90739c00-8495-11e9-8dc6-cc2a875d42ca.png)
 
-## Scan Depth Altering Tools
+### Scan Depth Altering Tools
 Use these to adjust the bake cage (bake range). Can be helpful to edit a cage so visually, but also can be difficult to use in complicated areas.
+
+### Per-Pixel Bake Settings
+
+![](https://user-images.githubusercontent.com/10729295/59580005-463d0e00-9084-11e9-9fcb-7e13f35e74cf.png)
