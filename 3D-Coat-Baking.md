@@ -35,4 +35,6 @@ Use these to adjust the bake cage (bake range). Can be helpful to edit a cage so
 
 ### Per-Pixel Bake Settings
 
-![](https://user-images.githubusercontent.com/10729295/59580005-463d0e00-9084-11e9-9fcb-7e13f35e74cf.png)
+With a Blender preset, using Blender 2.8 and 3D Coat 4.9.57, no Y channel flipping needs to occur when using the normal map in Blender or Unity 2019.
+
+![](https://user-images.githubusercontent.com/10729295/96070307-c7610c80-0e54-11eb-8215-640825d8e63a.png)
