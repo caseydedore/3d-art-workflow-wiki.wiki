@@ -35,6 +35,23 @@ Use these to adjust the bake cage (bake range). Can be helpful to edit a cage so
 
 ### Per-Pixel Bake Settings
 
-With a Blender preset, using Blender 2.8 and 3D Coat 4.9.57, no Y channel flipping needs to occur when using the normal map in Blender or Unity 2019.
+With a Blender preset, using Blender 2.8 and 3DCoat 4.9.57, no Y channel flipping needs to occur when using the normal map in Blender or Unity 2019.
 
 ![](https://user-images.githubusercontent.com/10729295/96070307-c7610c80-0e54-11eb-8215-640825d8e63a.png)
+
+**Lock normals**, **Triangulation** can be good options to use in case of normal map shading artifacts when exported to other systems. This has to be evaluated on a case-by-case basis. I've noticed no major shading issues in Blender, Eevee when simply applying a triangulation modifier to the mesh.
+
+3DCoat bake, for reference.
+
+![](https://user-images.githubusercontent.com/10729295/143726432-c6610f16-4dae-4fa1-a426-03026c3ebe1a.png)
+
+Blender pre-triangulation.
+
+![](https://user-images.githubusercontent.com/10729295/143726454-0124922c-de8e-4ca6-a8de-fbce44c24cc7.png)
+
+Post triangulation.
+
+![](https://user-images.githubusercontent.com/10729295/143726450-61927352-25b7-4b59-aa61-78d8bc03a21b.png)
+
+
+
