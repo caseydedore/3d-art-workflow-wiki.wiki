@@ -39,7 +39,11 @@ With a Blender preset, using Blender 2.8 and 3DCoat 4.9.57, no Y channel flippin
 
 ![](https://user-images.githubusercontent.com/10729295/96070307-c7610c80-0e54-11eb-8215-640825d8e63a.png)
 
-**Lock normals**, **Triangulation** can be good options to use in case of normal map shading artifacts when exported to other systems. This has to be evaluated on a case-by-case basis. I've noticed no major shading issues in Blender, Eevee when simply applying a triangulation modifier to the mesh.
+**Lock normals**, **Triangulation** can be good options to use in case of normal map shading artifacts when exported to other systems. This has to be evaluated on a case-by-case basis. 
+
+Without using these options or an explicitly triangulated mesh, I've noticed no major shading issues exporting to Blender, Eevee when simply applying a triangulation modifier (shortest diagonal) to the mesh.
+
+Use the same triangulation method between apps. Use shortest edge (shortest diagonal) as a rule as it's often the standard or default.
 
 3DCoat bake, for reference.
 
