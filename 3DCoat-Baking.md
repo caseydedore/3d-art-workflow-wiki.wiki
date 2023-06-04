@@ -43,7 +43,9 @@ With a Blender preset, using Blender 2.8 and 3DCoat 4.9.57, no Y channel flippin
 
 Without using these options or an explicitly triangulated mesh, I've noticed no major shading issues exporting to Blender, Eevee when simply applying a triangulation modifier (shortest diagonal) to the mesh.
 
-Use the same triangulation method between apps. Use shortest edge (shortest diagonal) as a rule as it's often the standard or default.
+If no triangulation is used in 3D Coat when baking, try using Fixed Alternate mode for triangulation in Blender.
+
+Use the same triangulation method between apps.
 
 3DCoat bake, for reference.
 
