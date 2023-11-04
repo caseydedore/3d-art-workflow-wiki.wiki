@@ -8,3 +8,4 @@
 # Blender
 
 - [Rigging](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Blender---Rigging)
+- [Baking](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Blender-Baking)
