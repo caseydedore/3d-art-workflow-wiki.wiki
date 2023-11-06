@@ -1,5 +1,26 @@
 Baking in Retopo Room. Majority of "normal" use cases is to use Bake w/ Normal Map (Per Pixel).
 
+### Common Use Maps
+
+Common maps baked in 3DCoat include:
+* Albedo, Metalness, Gloss, and others
+  * These are best painted on Retopo (lowpoly) objects in the Paint Room using object UV maps and bitmap layers.
+  * They may also be baked from vertex paint from the Sculpt (highpoly) object if that object contains them. This can be done in the Paint Room.
+  * Vertex paint from the highpoly may be baked and utilized in the lowpoly bitmap paint.
+     * This is helpful when painting pixel perfect regions of highpoly meshes which are used later for final painting on the lowpoly bake.
+* Normals.
+  * These are projected surface normal information from the highpoly mesh onto the to lowpoly mesh. As such, highpoly and lowpoly meshes are required.
+* Ambient Occlusion.
+  * These may be exported explicitly as an AO map or used for any other purposes within 3DCoat painting, ie Diffuse.
+  * Generate AO on the highpoly object _without any lowpoly objects visible_. Then this may be baked onto the lowpoly objects separately.
+     * If lowpoly objects are also visible the AO influence is baked combining high and low.
+  * If multiple objects need to be baked individually, display only one at a time, bake, and see the resulting AO layer in the Paint Room.
+     * Optionally combine the AO layers into one when done.
+* Cavity.
+     * For use internally in the Paint Room.
+     * Used by Paint tools to control the influence of the tool based on geometry convexity or concavity.
+
+
 ### Snap Modes
 ![](https://user-images.githubusercontent.com/10729295/58755244-9a48cf80-8494-11e9-8d02-b85cf9117fb9.png)
 
