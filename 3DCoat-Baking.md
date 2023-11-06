@@ -11,14 +11,15 @@ Common maps baked in 3DCoat include:
 * **Normals**.
   * These are projected surface normal information from the highpoly mesh onto the to lowpoly mesh.
 * **Ambient Occlusion**.
-  * These may be exported explicitly as an AO map or used for any other purposes within 3DCoat painting, ie Diffuse.
-  * Methods include highpoly and lowpoly in tandem or highpoly only and baked to lowpoly afterward.
-     * When generating AO from a highpoly to lowpoly in tandem, have both sets visible and ensure _Separate Paint Objects_ option is selected. Otherwise the AO influence combines high and low.
+  * These may be exported explicitly or used for further painting purposes in 3DCoat.
+  * Methods include baking from highpoly to lowpoly simultaneously or highpoly only and baked to lowpoly afterward.
+     * When generating AO from highpoly to lowpoly simultaneously, have both sets visible and ensure _Separate Paint Objects_ option is selected. Otherwise high and low influence each other.
      * Generate AO on the highpoly first without any lowpoly objects available. Then this may be baked onto the lowpoly objects later.
         * Ensure the highpoly AO layer blending mode is changed to _Standard Blend_ to allow it to be baked onto the lowpoly. **Needs confirmation.**
   * If objects require AO to not be influenced by other objects, display only one at a time, bake, and find the resulting AO layers in the Paint Room.
      * Optionally combine the AO layers into one when done.
-  * AO on highpoly objects are space and memory intensive. Optionally export AO, reimport as bitmap, and delete the original calculated AO to mitigate this. 
+  * AO on highpoly objects are space and memory intensive. Optionally export AO, reimport as bitmap, and delete the original calculated AO to mitigate this.
+  * If multiple AO bake passes are required on the same object, export each AO layer as color, combine externally, and reimport. This is to make a clean layer without association with the highpoly or original bake. Bakes will overwrite the lowpoly AO data. Unknown how else to do this.
 * **Cavity**.
      * For use internally in the Paint Room.
      * Used by Paint tools to control the influence of the tool based on geometry convexity or concavity.
