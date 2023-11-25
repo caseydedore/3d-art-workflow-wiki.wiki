@@ -1,4 +1,6 @@
-Using 3DCoat for baking, it is possible to isolate bake influence so that only identically named high poly (Sculpt) object details will be captured for the low poly (Retopo) equivalent. This is useful in a situation where multiple low poly objects are in close proximity.
+### Name Correspondence for Baking
+
+Using 3DCoat for baking, it is possible to isolate bake influence so that only identically named highpoly (Sculpt) object details will be captured for the lowpoly (Retopo) equivalent. This includes the children of matching objects in the highpoly. beneath This is useful in a situation where multiple lowpoly objects are in close proximity.
 
 The option is under the Bake menu.
 
@@ -19,7 +21,9 @@ Again using Named Correspondence, changing no other settings.
 ![](https://user-images.githubusercontent.com/10729295/90340125-b9088880-dfaa-11ea-812a-eb70e19df3a7.png)
 ![](https://user-images.githubusercontent.com/10729295/90340815-8e6cfe80-dfaf-11ea-896f-416d64ebada1.png)
 
+### Issues
 
+It appears that 3DCoat can get confused with a more complicated object hierarchy. Sometimes names correspond and the setting is enabled, but bleed over occurs between different portions of the hierarchy despite best intentions. **More investigation is needed.** If bleed issues occur it's best to just objects separately where the issues occur.
 
 
 
