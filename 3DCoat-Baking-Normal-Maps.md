@@ -6,4 +6,4 @@ Example, Lock Normals between 3DCoat and Blender. Blender should keep Autosmooth
 Example, no Lock Normals. Blender should then disable Autosmooth Normals and the triangulation method should be set to Beauty but not Keep Normals.
 
 ### Triangulation
-Enforce triangulation for the bake. Might help with shading issues and triangulation artifacts. At worst case, import an explicitly triangulated mesh for the bake. Then use the same mesh in destination systems.
+Enforce triangulation for the bake. Might help with shading issues and triangulation artifacts. At worst case, import an explicitly triangulated mesh for the bake. Afterward use the same mesh in other systems. It seems that most systems have similar triangulation algorithms and this is less often an issue as long as the mesh normals are carefully considered.
