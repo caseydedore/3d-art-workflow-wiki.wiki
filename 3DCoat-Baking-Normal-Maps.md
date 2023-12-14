@@ -1,6 +1,8 @@
 ### Lock Normals
 Very important setting to consider before and after baking. Preserve object's normals instead of recalculating them for the bake. Lock these when the desire is to use the object normals in other systems as well. Otherwise, recalculating them means that in each other system, these should be recalculated as well.
 
+If the mesh was created in the 3DCoat Retopo Room, it has custom normal smoothing. If this mesh is used for the bake it must be exported and used wherever the normal maps are also used! Otherwise there will be unavoidable artifacts in the normals maps due to incorrect mesh normal normal calculation from other systems.
+
 Example, Lock Normals between 3DCoat and Blender. Blender should keep Autosmooth Normals enabled (as is by default). If a triangulation modifier is used in Blender, ensure Keep Normals is used. This way, 3DCoat baked with the object normals, and Blender displays with the object normals.
 
 [Triangulation method is Beauty with Keep Normals.]
