@@ -14,4 +14,4 @@ Example, no Lock Normals. Blender should then disable Autosmooth Normals.
 ### Triangulation
 Enforce triangulation for the bake. Might help with shading issues and triangulation artifacts. At worst case, import an explicitly triangulated mesh for the bake. Afterward use the same mesh in other systems. It seems that most systems have similar triangulation algorithms and this is less often an issue as long as the mesh normals are carefully considered.
 
-Blender's Beauty triangulation method seems to match 3DCoat's Delauney algorithm. Set accordingly.
+Needs further testing, but Blender's Beauty or Shortest Diagonal triangulation method seems close to 3DCoat's triangulation.
