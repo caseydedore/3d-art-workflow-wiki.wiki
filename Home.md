@@ -10,3 +10,7 @@
 
 - [Baking](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Blender-Baking)
 - [Rigging](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Blender---Rigging)
+
+# Marmoset Toolbag
+
+- [General Settings](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Marmoset-Toolbag-General-Settings)
