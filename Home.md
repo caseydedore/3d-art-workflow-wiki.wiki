@@ -14,3 +14,4 @@
 # Marmoset Toolbag
 
 - [General Settings](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Marmoset-Toolbag-General-Settings)
+- [Baking](https://github.com/caseydedore/3d-art-workflow-wiki/wiki/Marmoset-Toolbag-Baking)
